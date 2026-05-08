@@ -1,4 +1,4 @@
-PROJECT CRUD LARAVEL - ELSA MARSA ROSANA
+PROJECT CRUD LARAVEL - Muhammad syaputra
 
 Cara menjalankan:
 1. composer create-project laravel/laravel pro-akuntansi
